@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Template Basic</title>
+</head>
+
+<body>
+    <h1>Template Basic</h1>
+    <!-- This is a st comment -->
+    <p>This is a simple template to demonstrate basic HTML structures</p>
+    <p>Welcome to the blog home page!</p>
+    {% comment %} Single variable {% endcomment %}
+     <p>Name: {{ name }}</p>
+     <p>Age: {{ age }}</p>
+     <p>Current Date: {{ date }}</p>
+    {% comment %} List Access {% endcomment %}
+     <p>First Skill: {{ skills.0 }}</p>
+     <p>Skills: {{ skills }}</p>
+     {% comment %} Obj Attributes {% endcomment %}
+     <p>User Name: {{ user.name }}</p>
+     <p>User Age: {{ user.age }}</p>
+     {% comment %} Disct  {% endcomment %}
+     <h2>Blog Information</h2>
+     <p>Title: {{ blog.title }}</p>
+     <p>Content: {{ blog.content|safe }}</p>
+     <h2>Author Information</h2>
+     <p>Author Name: {{ blog.author.name }}</p>
+     <p>Author Age: {{ blog.author.age }}</p>
+    {% comment %} Default Value {% endcomment %}
+     <P>Default empty value: {{empty_value|default:"No value provided"}}</P>
+     <P>Default empty value: {{empty_value|default_if_none:"No Data"}}</P>
+
+
+</body>
+
+</html>
